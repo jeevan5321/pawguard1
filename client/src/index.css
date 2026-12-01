@@ -1,0 +1,73 @@
+@import url('https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;700&family=DM+Sans:wght@400;500;700&display=swap');
+:root { --pine:#1f4d3a; --moss:#6b8f5e; --cream:#f3eedc; --paper:#fbf8ee; --bark:#2e2a24; --line:#e2dcc6; --muted:#6b6554; }
+* { box-sizing:border-box; }
+body { margin:0; background:#e9e4d0; color:var(--bark); font:16px/1.5 'DM Sans',system-ui,sans-serif; }
+h1,h2,h3 { font-family:'Bricolage Grotesque',system-ui,sans-serif; color:var(--pine); line-height:1.1; margin:0; }
+h2 { font-size:1.7rem; } h3 { font-size:1.1rem; margin:26px 0 12px; }
+.muted { color:var(--muted); font-size:.9rem; }
+button { font:inherit; font-weight:700; padding:13px 18px; border:0; border-radius:12px; background:var(--pine); color:var(--cream); cursor:pointer; }
+button.link { background:none; color:var(--pine); padding:4px; font-weight:500; text-decoration:underline; }
+button.wide { width:100%; margin-top:24px; }
+input, select { font:inherit; padding:12px; border:1px solid var(--line); border-radius:10px; background:#fff; width:100%; }
+:is(input,select,button,.photo):focus-visible { outline:3px solid var(--moss); outline-offset:2px; }
+label { display:grid; gap:4px; font-weight:500; } form { display:grid; gap:14px; }
+.error { color:#9b2c1f; margin:0; } .hint { background:#e4ecd9; padding:8px 12px; border-radius:10px; margin:0; font-size:.9rem; }
+.card { background:var(--paper); border:1px solid var(--line); border-radius:16px; padding:20px; display:grid; gap:14px; }
+
+.welcome { min-height:100vh; background-size:cover; background-position:center; display:flex; flex-direction:column; justify-content:space-between; align-items:center; padding:9vh 20px 32px; }
+.brandblock { text-align:center; color:var(--cream); } .brandblock h1 { color:var(--cream); font-size:2.6rem; margin-top:12px; } .brandblock p { margin:4px 0 0; opacity:.85; letter-spacing:.08em; }
+.welcome .card { width:min(400px,100%); }
+.seg { display:grid; grid-template-columns:1fr 1fr; background:#ece6d0; border-radius:12px; padding:4px; }
+.seg button { background:none; color:var(--muted); padding:9px; } .seg button.on { background:var(--pine); color:var(--cream); }
+
+.app { max-width:520px; margin:0 auto; min-height:100vh; background:var(--cream); }
+.app main { padding:24px 18px 110px; }
+.nav { position:fixed; bottom:0; left:50%; transform:translateX(-50%); width:min(520px,100%); display:grid; grid-template-columns:repeat(4,1fr); background:var(--paper); border-top:1px solid var(--line); padding:8px 6px 12px; }
+.nav button { background:none; color:var(--muted); display:grid; justify-items:center; gap:2px; padding:6px; font-size:.75rem; font-weight:500; }
+.nav button.on { color:var(--pine); font-weight:700; }
+.hello { display:flex; justify-content:space-between; align-items:center; gap:12px; margin-bottom:16px; }
+.round { width:44px; height:44px; padding:0; border-radius:50%; display:grid; place-items:center; flex:none; }
+.round.back { background:rgba(251,248,238,.92); color:var(--pine); box-shadow:0 2px 8px rgba(0,0,0,.18); }
+.stats { display:grid; grid-template-columns:1fr 1fr; gap:12px; }
+.stats div { background:var(--pine); color:var(--cream); border-radius:16px; padding:16px; display:grid; gap:2px; }
+.stats b { font:700 2rem 'Bricolage Grotesque'; line-height:1; } .stats span { opacity:.8; font-size:.85rem; }
+.stack { display:grid; gap:12px; }
+.petcard { width:100%; text-align:left; background:var(--paper); color:var(--bark); border:1px solid var(--line); border-radius:16px; padding:12px; display:flex; align-items:center; gap:12px; }
+.petcard .info { flex:1; display:grid; gap:2px; min-width:0; }
+.avatar { border-radius:50%; object-fit:cover; flex:none; background:var(--moss); }
+.avatar.ph { display:grid; place-items:center; color:var(--cream); font-weight:700; }
+.flags { display:flex; flex-wrap:wrap; gap:6px; margin-top:4px; }
+.flag { font-size:.72rem; font-weight:700; padding:3px 10px; border-radius:999px; }
+.flag.ok { background:#dcebd6; color:#2c6a3f; } .flag.low { background:#f6e6c0; color:#8a5a00; }
+.flag.cut { background:#f4d3cb; color:#9b2c1f; } .flag.none { background:#e7e3d3; color:var(--muted); } .flag.docs { background:#f6e6c0; color:#8a5a00; }
+.batt { display:inline-flex; align-items:center; gap:6px; color:var(--bark); font-weight:700; font-size:.85rem; }
+.batt .green { fill:#3f8f5f; } .batt .amber { fill:#d99a1e; } .batt .red { fill:#c0533a; }
+.plain { list-style:none; padding:0; margin:0; display:grid; gap:8px; }
+.plain li { background:var(--paper); border:1px solid var(--line); border-radius:12px; padding:12px 14px; font-size:.95rem; }
+.me { display:grid; justify-items:center; gap:8px; text-align:center; padding:24px 0; }
+.cover { position:relative; margin:-24px -18px 16px; height:240px; background:var(--moss); }
+.cover img, .coverph { width:100%; height:100%; object-fit:cover; display:grid; place-items:center; font:700 4rem 'Bricolage Grotesque'; color:var(--cream); }
+.cover .back { position:absolute; top:16px; left:16px; }
+.row { display:flex; justify-content:space-between; align-items:center; gap:12px; margin-bottom:8px; }
+.tag { background:var(--pine); color:var(--cream); padding:6px 14px; border-radius:999px; font-weight:700; letter-spacing:.04em; font-size:.85rem; }
+.facts { display:grid; grid-template-columns:1fr 1fr; gap:10px; margin:16px 0; }
+.facts div { background:var(--paper); border:1px solid var(--line); border-radius:12px; padding:10px 14px; }
+.facts dt { color:var(--muted); font-size:.8rem; } .facts dd { margin:0; font-weight:700; }
+.bigbatt { display:flex; align-items:center; gap:10px; }
+.photo { background:var(--moss); color:#fff; padding:13px; border-radius:12px; display:flex; justify-content:center; align-items:center; gap:8px; font-weight:700; cursor:pointer; }
+.docs { list-style:none; padding:0; margin:16px 0 0; display:grid; grid-template-columns:1fr 1fr; gap:12px; }
+.docs li { display:grid; gap:2px; } .docs img, .ph { width:100%; aspect-ratio:4/3; object-fit:cover; border-radius:12px; border:1px solid var(--line); background:var(--paper); }
+
+/* Safe zone map, photo picker, buttons */
+.welcome { background-color:var(--pine); }
+.map { height:280px; border-radius:16px; border:1px solid var(--line); isolation:isolate; margin-bottom:10px; }
+.picker { display:flex; align-items:center; gap:14px; }
+.pickbtns { display:grid; gap:8px; flex:1; }
+.photo.alt { background:var(--paper); color:var(--pine); border:1px solid var(--line); }
+.changephoto { position:absolute; right:16px; bottom:16px; padding:9px 14px; font-size:.85rem; box-shadow:0 2px 8px rgba(0,0,0,.25); }
+.btnrow { display:flex; gap:10px; flex-wrap:wrap; } .btnrow button { flex:1; min-width:140px; }
+button.alt { background:var(--paper); color:var(--pine); border:1px solid var(--line); }
+button:disabled { opacity:.6; cursor:default; }
+input[type=range] { padding:0; accent-color:var(--pine); }
+.flag.offline { background:#e7e3d3; color:var(--muted); }
+.plain li .muted { display:block; }
